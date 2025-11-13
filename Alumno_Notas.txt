@@ -1,0 +1,6 @@
+Alumno: Jose Daniel Cruz Cuba
+Notas:
+- 20.0
+- 15.0
+- 18.0
+- 19.0
